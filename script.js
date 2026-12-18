@@ -1,6 +1,6 @@
 // Set the date we're counting down to
 var countDownDate = new Date("Feb 6, 2027 18:00:25").getTime();
-var countDownDate1 = new Date("Dec 14,2026 18:00:25").getTime();
+var countDownDate1 = new Date("Dec 18,2026 18:00:25").getTime();
 let nthDay = document.getElementById("nth-day");
 console.log(countDownDate1);
 // Update the count down every 1 second
